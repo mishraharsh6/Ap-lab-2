@@ -1,2 +1,4 @@
 # Ap-lab-2
-This file contains...
+
+This repo contains all lab exercise
+
